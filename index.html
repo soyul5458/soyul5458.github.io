@@ -347,6 +347,12 @@ footer.site .col b{display:block;font-family:var(--serif);font-size:1rem;font-we
 .news-img{display:block;max-width:420px;width:100%;border-radius:10px;margin-top:10px;border:1px solid var(--line);object-fit:cover;}
 
 
+/* Student advising links */
+nav.main a.consult-nav,.contact a.consult-link{display:flex;align-items:center;justify-content:space-between;gap:12px;border:1px solid var(--line-2);border-radius:4px;padding:7px 12px;color:var(--ink-2);font-family:var(--sans);font-size:.78rem;font-weight:400;letter-spacing:0;line-height:1.5;white-space:nowrap;text-decoration:none}
+nav.main a.consult-nav:hover,.contact a.consult-link:hover{border-color:var(--ink-2);color:var(--ink);background:var(--wash);text-decoration:none}
+.contact dd.consult-contact{margin-top:12px}
+@media (min-width:821px) and (max-width:1050px){nav.main{gap:12px}.masthead .wrap-wide{gap:16px}}
+@media (max-width:820px){nav.main a.consult-nav{margin-top:8px;width:100%;border:1px solid var(--line-2)}}
 </style>
 </head>
 <body>
@@ -367,6 +373,7 @@ footer.site .col b{display:block;font-family:var(--serif);font-size:1rem;font-we
       <a href="#/students">Students</a>
       <a href="#/photos">Photos</a>
       <a href="#/news">News</a>
+      <a class="consult-nav" href="https://consult-booking-zeta.vercel.app/p/soyul5458" target="_blank" rel="noopener noreferrer" aria-label="상담 신청 (새 탭)">상담 신청<span aria-hidden="true">↗</span></a>
     </nav>
   </div>
 </header>
@@ -403,6 +410,7 @@ footer.site .col b{display:block;font-family:var(--serif);font-size:1rem;font-we
       <div>
         <dt>Contact</dt>
         <dd><a href="mailto:soyul5458@hnu.kr">soyul5458@hnu.kr</a><br>Tel +82-42-629-7634</dd>
+        <dd class="consult-contact"><a class="consult-link" href="https://consult-booking-zeta.vercel.app/p/soyul5458" target="_blank" rel="noopener noreferrer" aria-label="학생 상담 신청 (새 탭)">학생 상담 신청<span aria-hidden="true">↗</span></a></dd>
       </div>
     </dl>
   </div>
